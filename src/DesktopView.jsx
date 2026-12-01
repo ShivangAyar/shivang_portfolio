@@ -247,7 +247,7 @@ const achievements = [
 // CHRONOLOGICAL TIMELINE
 const timelineData = [
   {i: "🚀", y: "2026 Onwards", t: "Systems Architect", s: "The Next Chapter", d: "Building the next generation of resilient digital platforms. The future awaits!", c: "#7B61FF"},
-  {i: "🎓", y: "2024 - Present", t: "Advanced Diploma in Computer Programming", s: "Algonquin College", d: "Architecting enterprise-level APIs, full-stack applications, and object-oriented systems.", c: "#00E5FF"},
+  {i: "🎓", y: "2024 - Present", t: "Computer Programming | Ontario College Diploma", s: "Algonquin College", d: "Architecting enterprise-level APIs, full-stack applications, and object-oriented systems.", c: "#00E5FF"},
   {i: "💻", y: "2023 - 2025", t: "Full-Stack Developer", s: "Freelance", d: "Building scalable web architectures, custom financial trackers, and dynamic UI systems for clients.", c: "#00E5FF"},
   {i: "📚", y: "2021 - 2023", t: "Computer Science Pathway", s: "Fraser International College", d: "Established a rigorous foundation in algorithm design, data structures, and computational logic.", c: "#7B61FF"}
 ];
@@ -333,12 +333,12 @@ export default function DesktopView() {
             <h1 className="text-8xl md:text-[9rem] font-black text-white mb-6 tracking-tighter uppercase leading-[0.85]">
               I'm <br/><span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00E5FF] via-white to-[#FF8C00]">Shivang.</span>
             </h1>
-            <h2 className="text-4xl font-bold text-gray-300 mb-8 tracking-tight">Full-Stack Architect</h2>
+            <h2 className="text-4xl font-bold text-gray-300 mb-8 tracking-tight">Mobile &amp; Full-Stack Development</h2>
             
             <p className="text-2xl text-gray-400 mt-6 mb-8 font-light max-w-2xl border-l-2 border-[#FF8C00] pl-8 leading-relaxed">
               A Computer Programming student at Algonquin College specializing in building scalable web apps, robust APIs, and immersive digital experiences. If it involves code, I'm in.
             </p>
-            <p className="text-[#00E5FF] font-medium tracking-widest uppercase text-sm mb-12 pl-8">Whatever you imagine, I can build it.</p>
+            <p className="text-[#00E5FF] font-medium tracking-widest uppercase text-sm mb-12 pl-8">Computer Programming at Algonquin College</p>
 
             <div className="flex gap-6 pl-8">
               <a href="#projects" onClick={(e) => { e.preventDefault(); document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' }); }} className="bg-[#00E5FF] text-black px-12 py-5 text-[10px] font-black tracking-[0.4em] uppercase hover:bg-white hover:text-black transition-all shadow-[0_0_20px_rgba(0,229,255,0.4)] rounded-xl cursor-pointer">Explore Builds</a>
