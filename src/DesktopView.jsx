@@ -235,7 +235,6 @@ const projectsData = [
   { title: "DevOps CI/CD Dashboard", desc: "A control center that automatically tests and deploys code updates to live servers without breaking the application state.", tags: ["AWS", "Python", "GitHub"], color: "#7B61FF", icon: "🚀" }
 ];
 
-const techStack = ["Java", "Python", "C#", "JavaScript", "HTML5", "CSS3", "React", "Node.js", "MySQL", "PostgreSQL", "MongoDB", "Git", "GitHub", "AWS", "Docker", "Power BI", "REST APIs"];
 
 const achievements = [
   { icon: "🏆", title: "Tech Hackathon Competitor", desc: "Demonstrated rapid problem-solving and flawless full-stack MVP execution under strict 24-hour time constraints." },
@@ -422,17 +421,8 @@ export default function DesktopView() {
             </div>
         </section>
 
-        {/* TECH STACK & ACHIEVEMENTS */}
+        {/* ACHIEVEMENTS */}
         <section id="achievements" className="max-w-7xl mx-auto px-10 py-32 w-full relative z-30">
-          <div className="mb-24">
-             <h3 className="text-3xl font-black text-white text-center mb-8 uppercase tracking-widest">Tech <span className="text-[#00E5FF]">Stack</span></h3>
-             <div className="flex flex-wrap justify-center gap-4 max-w-5xl mx-auto">
-                {techStack.map((tech, i) => (
-                   <span key={i} className="px-6 py-3 rounded-full bg-white/[0.03] border border-white/10 text-gray-300 text-sm font-bold tracking-wider hover:border-[#00E5FF]/50 hover:text-white transition-all cursor-default shadow-lg">{tech}</span>
-                ))}
-             </div>
-          </div>
-
           <div>
              <h3 className="text-3xl font-black text-white text-center mb-12 uppercase tracking-widest">Key <span className="text-[#FF8C00]">Achievements</span></h3>
              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

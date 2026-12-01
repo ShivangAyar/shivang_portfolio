@@ -227,7 +227,6 @@ const projectsData = [
   { title: "DevOps CI/CD Dashboard", desc: "A control center that automatically tests and deploys code updates to live servers without breaking the application state.", tags: ["AWS", "Python", "GitHub"], color: "#7B61FF", icon: "🚀" }
 ];
 
-const techStack = ["Java", "Python", "C#", "JavaScript", "HTML5", "CSS3", "React", "Node.js", "MySQL", "PostgreSQL", "MongoDB", "Git", "GitHub", "AWS", "Docker", "Power BI", "REST APIs"];
 
 const achievements = [
   { icon: "🏆", title: "3rd Place in Tech Hackathon", desc: "Demonstrated rapid problem-solving and flawless full-stack MVP execution under strict 24-hour time constraints." },
@@ -445,17 +444,8 @@ export default function MobileView() {
           <CompCard title="DevOps" icon="☁️" skills={[{n:"Git / GitHub",v:"95%"},{n:"AWS",v:"80%"},{n:"Docker",v:"75%"},{n:"CI/CD",v:"85%"}]} />
         </section>
 
-        {/* TECH STACK & ACHIEVEMENTS */}
+        {/* ACHIEVEMENTS */}
         <section id="achievements" className="px-6 py-32 w-full relative z-30">
-          <div className="mb-24">
-             <h3 className="text-3xl font-black text-white text-center mb-10 uppercase tracking-widest">Tech <span className="text-[#00E5FF]">Stack</span></h3>
-             <div className="flex flex-wrap justify-center gap-3">
-                {techStack.map((tech, i) => (
-                   <span key={i} className="px-5 py-2.5 rounded-full bg-white/[0.03] border border-white/10 text-gray-300 text-xs font-bold tracking-wider shadow-lg">{tech}</span>
-                ))}
-             </div>
-          </div>
-
           <div>
              <h3 className="text-3xl font-black text-white text-center mb-12 uppercase tracking-widest">Key <span className="text-[#FF8C00]">Achievements</span></h3>
              <div className="grid grid-cols-1 gap-6">
